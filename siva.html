@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>T. Sivasakthi | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+<style>
+  * { box-sizing: border-box; margin:0; padding:0; font-family: 'Poppins', sans-serif; }
+  body { background:#020617; color:#e5e7eb; scroll-behavior:smooth; }
+  a { text-decoration:none; color: inherit; }
+  header { min-height:100vh; display:grid; grid-template-columns:1fr 1fr; align-items:center; padding:80px; background: radial-gradient(circle at left, rgba(14,165,233,0.25), transparent 60%), #020617; }
+  .hero-text h1 { font-size:3.5rem; line-height:1.2; }
+  .hero-text span { color:#22d3ee; }
+  .hero-text p { margin-top:18px; max-width:520px; color:#cbd5f5; }
+  .hero-image { justify-self:center; background: linear-gradient(145deg, #22d3ee, #1e3a8a); padding:10px; border-radius:28px; opacity:0; transform:translateY(50px); transition:1s; }
+  .hero-image.show { opacity:1; transform:translateY(0); }
+  .hero-image img { width:320px; border-radius:22px; display:block; }
+  nav { position:fixed; top:0; width:100%; background: rgba(2,6,23,0.8); backdrop-filter: blur(10px); z-index:20; }
+  nav ul { display:flex; justify-content:center; gap:35px; padding:18px; list-style:none; }
+  nav a { color:#e5e7eb; font-weight:600; }
+  nav a:hover { color:#22d3ee; }
+  section { max-width:1200px; margin:auto; padding:100px 30px; opacity:0; transform:translateY(50px); transition:1s; }
+  section.show { opacity:1; transform:translateY(0); }
+  h2 { font-size:2.4rem; margin-bottom:40px; }
+  h2 span { color:#22d3ee; }
+  .card { background: rgba(255,255,255,0.04); border: 1px solid rgba(34,211,238,0.2); padding:30px; border-radius:20px; opacity:0; transform:translateY(30px); transition:0.8s; }
+  .card.show { opacity:1; transform:translateY(0); }
+  .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); gap:30px; }
+  .tag { display:inline-block; border:1px solid #22d3ee; color:#22d3ee; padding:8px 18px; border-radius:30px; margin:8px 8px 0 0; font-size:0.9rem; opacity:0; transform:translateY(20px); transition:0.5s; }
+  .tag.show { opacity:1; transform:translateY(0); }
+  footer { text-align:center; padding:40px; color:#94a3b8; }
+  form input, form textarea { width:100%; padding:12px; border-radius:10px; border:none; background:#1f2937; color:white; margin-bottom:12px; }
+  form button { background:#22d3ee; color:black; font-weight:bold; padding:12px; border:none; border-radius:10px; cursor:pointer; transition:0.3s; }
+  form button:hover { background:#1e40af; color:white; }
+  @media (max-width:768px) { header { grid-template-columns:1fr; text-align:center; } .hero-image { margin-top:20px; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#internship">Internship</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<header>
+  <div class="hero-text">
+    <h1>T. Sivasakthi</h1>
+    <p>Data Science Aspirant • Computer Science Engineer • IT Sector Fresher</p>
+    <p>📧 sivasakthins001@gmail.com | 📞 7448890429 | 📍 Chengalpattu</p>
+  </div>
+  <div class="hero-image">
+    <img src="hero-image.png" alt="Sivasakthi">
+  </div>
+</header>
+
+<section id="about">
+  <h2>About <span>Me</span></h2>
+  <div class="card">
+    <p>I am a Computer Science Engineering student with a strong interest in Data Science. I enjoy analyzing data, building web projects, and learning modern technologies. My goal is to begin my professional journey in the IT sector with a reputed organization like Infosys.</p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Technical <span>Skills</span></h2>
+  <div class="card" style="display:flex; flex-wrap:wrap;">
+    <span class="tag">Python</span>
+    <span class="tag">Java</span>
+    <span class="tag">HTML</span>
+    <span class="tag">CSS</span>
+    <span class="tag">JavaScript</span>
+    <span class="tag">NumPy</span>
+    <span class="tag">Pandas</span>
+    <span class="tag">Matplotlib</span>
+    <span class="tag">SQL</span>
+    <span class="tag">MongoDB</span>
+    <span class="tag">Excel</span>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>E-Commerce Website</h3>
+      <p>Perfume selling platform with product listings and clean UI design.</p>
+    </div>
+    <div class="card">
+      <h3>Movie Website</h3>
+      <p>Movie information website with organized content and responsive layout.</p>
+    </div>
+  </div>
+</section>
+
+<section id="internship">
+  <h2>Internship</h2>
+  <div class="card">
+    <h3>Hexalith Solutions</h3>
+    <p>Completed a one-month internship with hands-on technical exposure and teamwork experience.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact <span>Me</span></h2>
+  <div class="card">
+    <div style="display:flex; gap:10px; margin-bottom:15px;"><i class="fas fa-envelope" style="color:#22d3ee"></i> sivasakthins001@gmail.com</div>
+    <div style="display:flex; gap:10px; margin-bottom:15px;"><i class="fas fa-phone" style="color:#22d3ee"></i> 7448890429</div>
+    <div style="display:flex; gap:10px; margin-bottom:15px;"><i class="fas fa-map-marker-alt" style="color:#22d3ee"></i> Chengalpattu</div>
+
+    <form>
+      <input type="text" placeholder="Your Name">
+      <input type="email" placeholder="Your Email">
+      <textarea placeholder="Your Message"></textarea>
+      <button>Send Message</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  © 2026 T. Sivasakthi • Portfolio
+</footer>
+
+<script>
+  // Scroll animation
+  const sections = document.querySelectorAll('section, .hero-image, .card, .tag');
+  const options = { threshold: 0.2 };
+
+  const observer = new IntersectionObserver((entries, observer) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        entry.target.classList.add('show');
+      }
+    });
+  }, options);
+
+  sections.forEach(sec => observer.observe(sec));
+</script>
+
+</body>
+</html>
